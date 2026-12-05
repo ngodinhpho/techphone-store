@@ -1,0 +1,9 @@
+{
+    "name": "techphone/shop",
+    "description": "Tech Phone - website bán điện thoại & phụ kiện (PHP + MySQL)",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
